@@ -1,0 +1,76 @@
+### Create article
+POST http://localhost:3000/articles
+Content-Type:  application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwibmFtZSI6IlNpbXBsZSBVc2VyIiwiZW1haWwiOiJzaW1wbGVAdXNlci5tZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzYzMjI5MjU1LCJleHAiOjE3NjMyMjk4NTV9.4dLjHikYwVnA-ozLbjKJ7TjkXjHq4pwvtnnCN8bPuSg
+
+{
+  "title": "4 article",
+  "text": "Simple second text",
+  "description": "simple second",
+  "tags": "second, simple"
+}
+
+### Get article list
+GET http://localhost:3000/articles
+
+### Get article by id
+GET http://localhost:3000/articles/1
+
+### Update article by id
+PUT http://localhost:3000/articles/1
+Content-Type:  application/json
+
+{
+  "title": "Change First article",
+  "text": "Hard text",
+  "description": "hard first",
+  "tags": "first, hard"
+}
+
+### Delete article by id
+DELETE http://localhost:3000/articles/3
+
+
+### SignUp
+POST http://localhost:3000/auth/sign-up
+Content-Type: application/json
+
+{
+  "name": "Kirill Gavrilov",
+  "email": "admin@gavrilovlog.me",
+  "password": "Social123"
+}
+
+### SignIn
+POST http://localhost:3000/auth/sign-in
+Content-Type: application/json
+
+{
+  "email" : "admin@gmail.com",
+  "password" : "Social123"
+}
+
+### RefreshToken
+POST http://localhost:3000/auth/refresh-token
+Content-Type: application/json
+
+{
+  "token": "ZaQIEXIuGcdCsKJRlNYikDszUpESV28cuTZQ-eHJD9nzswCeYAqzGkGy8NbOOIf4"
+}
+
+
+### GetMe
+GET http://localhost:3000/users/me
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwibmFtZSI6IktpcmlsbCBHYXZyaWxvdiIsImVtYWlsIjoiYWRtaW5AZ2F2cmlsb3Zsb2cubWUiLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NjMyMjkxOTQsImV4cCI6MTc2MzIyOTc5NH0.7Snf-Gox2zXXA_AjajVfqx4tMzo_Aw85iIZRxHMgAI4
+
+
+///////////////////////////////////////////////////////////////////////////////////////////////
+
+{
+  "email" : "simple@user.me",
+  "password" : "Social123"
+}
+{
+  "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwibmFtZSI6IlNlcmdleSIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzc0NjMzODI5LCJleHAiOjE3NzQ2MzQ0Mjl9.BKORR2faa52vDqloep_soOnNPJ1UxtoDIP2ZEs9drtU",
+  "refreshToken": "FJZfHRJ7wNgpoKKb7YjPpigsUJU9wQ059Sg1oX_grMT6RJ1md53uX1tyy2ePWNV0"
+}
